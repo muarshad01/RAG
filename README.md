@@ -8,6 +8,6 @@
 
 ***
 
-( 1 ) Building an AI product for your company using context engineering, MCP, Agents, RAG, Finetuning
-( 2 ) Training your workforce
-( 3 ) Make maximum use of AI tools like Claude Code, Opus 4.6, and Codex
+1. Building an AI product for your company using `context engineering, MCP, Agents, RAG, Finetuning`
+2. Training your workforce
+3. Make maximum use of AI tools like `Claude Code, Opus 4.6, and Codex`
